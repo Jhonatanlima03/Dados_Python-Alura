@@ -40,7 +40,7 @@ Navegue até a pasta do projeto no seu terminal e execute o comando do Streamlit
 streamlit run app.py
 ```
 
-O dashboard será aberto automaticamente no seu navegador padrão (geralmente em `http://localhost:8501`).
+O dashboard será aberto automaticamente no seu navegador padrão `https://dados-py-alura.streamlit.app/`.
 
 ## 📈 Funcionalidades do Dashboard
 
@@ -55,3 +55,4 @@ O dashboard será aberto automaticamente no seu navegador padrão (geralmente em
 
 ---
 Desenvolvido durante a Imersão Dados com Python - Alura.
+
